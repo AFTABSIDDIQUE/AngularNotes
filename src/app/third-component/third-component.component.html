@@ -1,0 +1,27 @@
+<p>third-component works!</p>
+<input type="text" [(ngModel)]="txt">
+<h1 [style.color]="txt">Masstech</h1>
+
+<input type="text" #data>
+<input type="submit" (click)="fun(data.value)">
+<h3 [style.color]="txtcolor">MasstechEdu</h3>
+<div *ngFor="let x of arrObject">
+    {{x.id}}-{{x.name}}-{{x.salary}}
+</div>
+
+<table class="table">
+  <thead>
+    <tr>
+      <th scope="col">Id</th>
+      <th scope="col">Name</th>
+      <th scope="col">Salary</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr  *ngFor="let x of arrObject">
+      <th scope="row">{{x.id}}</th>
+      <td>{{x.name}}</td>
+      <td>{{x.salary}}</td>
+    </tr>
+  </tbody>
+</table>
